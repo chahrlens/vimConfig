@@ -1,0 +1,64 @@
+-- local dap = require("dap")
+--
+-- -- Configuración de DAP para Node.js
+-- dap.adapters.node2 = {
+--   type = "executable",
+--   command = "node",
+--   args = { os.getenv("HOME") .. "/.local/share/nvim/dap-adapters/vscode-js-debug/out/src/vsDebugServer.js" },
+-- }
+-- dap.configurations.javascript = {
+--   {
+--     type = "node2",
+--     request = "launch",
+--     name = "Launch file",
+--     program = "${file}",
+--     cwd = vim.fn.getcwd(),
+--   },
+--   {
+--     type = "node2",
+--     request = "attach",
+--     name = "Attach",
+--     processId = require("dap.utils").pick_process,
+--     cwd = vim.fn.getcwd(),
+--   },
+-- }
+--
+-- -- Configuración de DAP para Flutter/Dart
+-- dap.adapters.dart = {
+--   type = "executable",
+--   command = vim.fn.getcwd() .. "/.fvm/flutter/bin/dart", -- Ruta relativa al proyecto
+--   args = { "debug_adapter" },
+-- }
+-- dap.configurations.dart = {
+--   {
+--     type = "dart",
+--     request = "launch",
+--     name = "Flutter (Android/iOS)",
+--     program = "${workspaceFolder}/lib/main.dart",
+--     cwd = "${workspaceFolder}",
+--   },
+--   {
+--     type = "dart",
+--     request = "launch",
+--     name = "Flutter Web (Chrome)",
+--     program = "${workspaceFolder}/lib/main.dart",
+--     cwd = "${workspaceFolder}",
+--     toolArgs = { "-d", "chrome" }, -- Ejecutar en Chrome
+--   },
+--   {
+--     type = "dart",
+--     request = "launch",
+--     name = "Flutter (Windows)",
+--     program = "${workspaceFolder}/lib/main.dart",
+--     cwd = "${workspaceFolder}",
+--     toolArgs = { "-d", "windows" }, -- Ejecutar en Windows
+--   },
+--   {
+--     type = "dart",
+--     request = "launch",
+--     name = "Flutter (Linux)",
+--     program = "${workspaceFolder}/lib/main.dart",
+--     cwd = "${workspaceFolder}",
+--     toolArgs = { "-d", "linux" }, -- Ejecutar en Linux
+--   },
+-- }
